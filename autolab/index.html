@@ -7303,7 +7303,7 @@ if(OFFLINE){ $("#offlineBox").hidden=false; keyUI(); }
       if((r.status===400&&/API key/i.test(last))||r.status===401) throw new Error("Gemini가 이 키를 거절했어요.\n키를 '바꾸기'로 다시 넣어 보세요. 앞뒤 빈칸 없이 전체를 복사해야 해요.\n<small>구글 메시지: "+esc(last.slice(0,140))+"</small>");
       if(r.status===429){ hit429=true; continue; }
     }
-    if(net) throw new Error("여기서는 Gemini에 연결이 안 돼요.\n휴대폰 주소(coldplay858-max.github.io/thegapnote/autolab/)에서 열어 주세요.");
+    if(net) throw new Error('Claude 앱 안에서는 Gemini 연결이 막혀 있어요.\n아래 주소를 눌러 크롬에서 열어 주세요 👇\n<a href="https://coldplay858-max.github.io/thegapnote/autolab/" target="_blank" rel="noopener" style="font-weight:800">coldplay858-max.github.io/thegapnote/autolab/</a>');
     if(hit429) throw new Error("오늘 Gemini 무료 사용량을 다 썼어요. 1~2분 뒤 다시 누르거나 내일 다시 해 주세요. (결제 카드를 안 연결했으면 돈은 안 나가요)");
     throw new Error("Gemini 오류: "+last.slice(0,160));
   }
